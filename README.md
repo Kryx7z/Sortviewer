@@ -26,8 +26,6 @@ sudo -u www-data rm Sortviewer.zip
 sudo -u www-data php /var/www/nextcloud/occ app:enable sortviewer
 ```
 
-After enabling the app, reload Files with Ctrl+F5.
-
 ## How to use it
 
 1. Open a folder in the Nextcloud **Files** app.
