@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Sortviewer">
+    <title>Sortviewer</title>
+    <rect width="960" height="240" fill="#0082c9"/>
+    <g transform="translate(70 40) scale(1.6)">
+    <path d="M46 16H86a8 8 0 0 1 8 8V86a8 8 0 0 1-8 8H24a8 8 0 0 1-8-8V46" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 8H38L23 32Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="34" y="38" width="22" height="18" rx="2.5" fill="none" stroke="#fff" stroke-width="2.5"/>
+    <polygon points="37,53 42,46 45.5,49.5 49,44 53,53" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/>
+    <rect x="62" y="38" width="22" height="18" rx="2.5" fill="none" stroke="#fff" stroke-width="2.5"/>
+    <polygon points="65,53 70,46 73.5,49.5 77,44 81,53" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/>
+    <rect x="34" y="66" width="22" height="18" rx="2.5" fill="none" stroke="#fff" stroke-width="2.5"/>
+    <polygon points="37,81 42,74 45.5,77.5 49,72 53,81" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/>
+    <rect x="62" y="66" width="22" height="18" rx="2.5" fill="none" stroke="#fff" stroke-width="2.5"/>
+    <polygon points="65,81 70,74 73.5,77.5 77,72 81,81" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <text x="280" y="152" fill="#fff" font-family="Nunito, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="1">Sortviewer</text>
+</svg>

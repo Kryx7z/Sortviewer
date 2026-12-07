@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>sortviewer</id>
+	<name>Sort Viewer</name>
+	<summary>Make the media viewer follow the sort order of the Files list</summary>
+	<description><![CDATA[Sort Viewer makes the previous / next buttons of the Nextcloud media viewer follow the order in which the Files app is showing a folder (name, modification date, size, ascending or descending), instead of the viewer's own order.
+
+It only changes the order of the viewer carousel when a file is opened from the Files app. It does not modify any file or metadata, has no settings and sends nothing anywhere. If the order cannot be determined, the standard viewer behaviour is kept.
+
+Sort Viewer relies on internal components of Nextcloud and has only been tested on Nextcloud 35.0.3 (Hub 26 Summer). If it stops working after an update, run `__sortviewerDiag()` in the browser console and open an issue with the output.]]></description>
+	<version>1.1.0</version>
+	<licence>AGPL-3.0-or-later</licence>
+	<author>Kryx</author>
+	<namespace>SortViewer</namespace>
+	<category>multimedia</category>
+	<website>https://github.com/Kryx7z/Sortviewer</website>
+	<bugs>https://github.com/Kryx7z/Sortviewer/issues</bugs>
+	<repository type="git">https://github.com/Kryx7z/Sortviewer.git</repository>
+	<dependencies>
+		<nextcloud min-version="35" max-version="35"/>
+	</dependencies>
+</info>
